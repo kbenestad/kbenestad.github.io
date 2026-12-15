@@ -71,3 +71,4 @@
 | v0.41.0 | 2026-11-05 | Apps > Phone can uninstall the ticked apps for the chosen Android user |
 | v0.42.0 | 2026-11-05 | shared package manifest (names, developers, categories) for Apps and Packages, library grouped by category, export/import in Preferences |
 | v0.42.1 | 2026-11-23 | Shell gains interactive adb shell, adb pull for folders and adb bugreport; Shell accepts adb install, push, pull, uninstall, reboot, logcat, devices, root, tcpip and more;  explains the ones a browser cannot do |
+| v0.43.0 | 2026-12-15 | Shell runs several pasted lines one after the other after one confirmation |
