@@ -72,3 +72,4 @@
 | v0.42.0 | 2026-11-05 | shared package manifest (names, developers, categories) for Apps and Packages, library grouped by category, export/import in Preferences |
 | v0.42.1 | 2026-11-23 | Shell gains interactive adb shell, adb pull for folders and adb bugreport; Shell accepts adb install, push, pull, uninstall, reboot, logcat, devices, root, tcpip and more;  explains the ones a browser cannot do |
 | v0.43.0 | 2026-12-15 | Shell runs several pasted lines one after the other after one confirmation |
+| v0.44.0 | 2026-12-15 | Privacy tab gains network ratings, wake word, network watchlist and location bypass list; All keys shows a description for many global settings and system properties |
